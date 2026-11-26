@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Enable recovery server debugger",
+      "type": "process",
+      "command": "/bin/sh",
+      "args": ["${workspaceFolder}/scripts/enable-debugger.sh"],
+      "problemMatcher": []
+    }
+  ]
+}

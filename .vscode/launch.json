@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Attach to recovery server",
+      "type": "node",
+      "request": "attach",
+      "preLaunchTask": "Enable recovery server debugger",
+      "address": "127.0.0.1",
+      "port": 9229,
+      "outFiles": ["${workspaceFolder}/.next/dev/server/**/*.js"],
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "Debug recovery UI",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://127.0.0.1:3000",
+      "webRoot": "${workspaceFolder}"
+    }
+  ]
+}
